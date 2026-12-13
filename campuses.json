@@ -1,0 +1,1757 @@
+{
+  "campuses": [
+    {
+      "id": "hitu-kunitachi",
+      "name": "国立キャンパス",
+      "university": "一橋大学",
+      "address": "東京都国立市中2-1",
+      "access": "国立駅 南口から徒歩約10分",
+      "walkMinutes": 10,
+      "station": {
+        "name": "国立",
+        "latitude": 35.69923,
+        "longitude": 139.44634,
+        "lines": [
+          "JR中央線"
+        ]
+      }
+    },
+    {
+      "id": "isct-ookayama",
+      "name": "大岡山キャンパス",
+      "university": "東京科学大学",
+      "address": "東京都目黒区大岡山2-12-1",
+      "access": "大岡山駅から徒歩1分",
+      "walkMinutes": 1,
+      "station": {
+        "name": "大岡山",
+        "latitude": 35.60746,
+        "longitude": 139.68591,
+        "lines": [
+          "東急大井町線",
+          "東急目黒線"
+        ]
+      }
+    },
+    {
+      "id": "ynu-tokiwadai",
+      "name": "常盤台キャンパス",
+      "university": "横浜国立大学",
+      "address": "神奈川県横浜市保土ケ谷区常盤台79-1",
+      "access": "三ツ沢上町駅から徒歩約16分（相鉄線 和田町駅からは徒歩約20分）",
+      "walkMinutes": 16,
+      "station": {
+        "name": "三ツ沢上町",
+        "latitude": 35.47653,
+        "longitude": 139.60539,
+        "lines": [
+          "横浜市ブルーライン"
+        ]
+      }
+    },
+    {
+      "id": "chiba-nishichiba",
+      "name": "西千葉キャンパス",
+      "university": "千葉大学",
+      "address": "千葉県千葉市稲毛区弥生町1-33",
+      "access": "西千葉駅から徒歩1分",
+      "walkMinutes": 1,
+      "station": {
+        "name": "西千葉",
+        "latitude": 35.62264,
+        "longitude": 140.10334,
+        "lines": [
+          "JR総武線"
+        ]
+      }
+    },
+    {
+      "id": "chuo-tama",
+      "name": "多摩キャンパス",
+      "university": "中央大学",
+      "address": "東京都八王子市東中野742-1",
+      "access": "多摩モノレール 中央大学・明星大学駅からすぐ",
+      "walkMinutes": 2,
+      "station": {
+        "name": "中央大学・明星大学",
+        "latitude": 35.64197,
+        "longitude": 139.40867,
+        "lines": [
+          "多摩モノレール"
+        ]
+      }
+    },
+    {
+      "id": "chuo-myogadani",
+      "name": "茗荷谷キャンパス",
+      "university": "中央大学",
+      "address": "東京都文京区大塚1-4-1",
+      "access": "茗荷谷駅から徒歩1分",
+      "walkMinutes": 1,
+      "station": {
+        "name": "茗荷谷",
+        "latitude": 35.71699,
+        "longitude": 139.73718,
+        "lines": [
+          "東京メトロ丸ノ内線"
+        ]
+      }
+    },
+    {
+      "id": "chuo-korakuen",
+      "name": "後楽園キャンパス",
+      "university": "中央大学",
+      "address": "東京都文京区春日1-13-27",
+      "access": "後楽園駅から徒歩約5分",
+      "walkMinutes": 5,
+      "station": {
+        "name": "後楽園",
+        "latitude": 35.7079,
+        "longitude": 139.75186,
+        "lines": [
+          "東京メトロ丸ノ内線",
+          "東京メトロ南北線"
+        ]
+      }
+    },
+    {
+      "id": "chuo-ichigaya",
+      "name": "市ヶ谷田町キャンパス",
+      "university": "中央大学",
+      "address": "東京都新宿区市谷田町1-18",
+      "access": "市ケ谷駅から徒歩約5分",
+      "walkMinutes": 5,
+      "station": {
+        "name": "市ケ谷",
+        "latitude": 35.69111,
+        "longitude": 139.73524,
+        "lines": [
+          "JR中央線",
+          "東京メトロ南北線"
+        ]
+      }
+    },
+    {
+      "id": "meiji-izumi",
+      "name": "和泉キャンパス",
+      "university": "明治大学",
+      "address": "東京都杉並区永福1-9-1",
+      "access": "明大前駅から徒歩約5分",
+      "walkMinutes": 5,
+      "station": {
+        "name": "明大前",
+        "latitude": 35.66876,
+        "longitude": 139.65035,
+        "lines": [
+          "京王線",
+          "京王井の頭線"
+        ]
+      }
+    },
+    {
+      "id": "meiji-surugadai",
+      "name": "駿河台キャンパス",
+      "university": "明治大学",
+      "address": "東京都千代田区神田駿河台1-1",
+      "access": "御茶ノ水駅から徒歩約3分",
+      "walkMinutes": 3,
+      "station": {
+        "name": "御茶ノ水",
+        "latitude": 35.6996,
+        "longitude": 139.76495,
+        "lines": [
+          "JR中央線",
+          "JR総武線",
+          "東京メトロ丸ノ内線"
+        ]
+      }
+    },
+    {
+      "id": "meiji-ikuta",
+      "name": "生田キャンパス",
+      "university": "明治大学",
+      "address": "神奈川県川崎市多摩区東三田1-1-1",
+      "access": "小田急線 生田駅から徒歩約10分",
+      "walkMinutes": 10,
+      "station": {
+        "name": "生田",
+        "latitude": 35.61495,
+        "longitude": 139.54202,
+        "lines": [
+          "小田急小田原線"
+        ]
+      }
+    },
+    {
+      "id": "meiji-nakano",
+      "name": "中野キャンパス",
+      "university": "明治大学",
+      "address": "東京都中野区中野4-21-1",
+      "access": "中野駅から徒歩約8分",
+      "walkMinutes": 8,
+      "station": {
+        "name": "中野",
+        "latitude": 35.70577,
+        "longitude": 139.66584,
+        "lines": [
+          "JR中央線",
+          "JR総武線",
+          "東京メトロ東西線"
+        ]
+      }
+    },
+    {
+      "id": "aoyama-aoyama",
+      "name": "青山キャンパス",
+      "university": "青山学院大学",
+      "address": "東京都渋谷区渋谷4-4-25",
+      "access": "表参道駅から徒歩約5分（渋谷駅からは徒歩約10分）",
+      "walkMinutes": 5,
+      "station": {
+        "name": "表参道",
+        "latitude": 35.66525,
+        "longitude": 139.71231,
+        "lines": [
+          "東京メトロ千代田線",
+          "東京メトロ半蔵門線",
+          "東京メトロ銀座線"
+        ]
+      }
+    },
+    {
+      "id": "aoyama-sagamihara",
+      "name": "相模原キャンパス",
+      "university": "青山学院大学",
+      "address": "神奈川県相模原市中央区淵野辺5-10-1",
+      "access": "淵野辺駅から徒歩約7分",
+      "walkMinutes": 7,
+      "station": {
+        "name": "淵野辺",
+        "latitude": 35.56878,
+        "longitude": 139.39507,
+        "lines": [
+          "JR横浜線"
+        ]
+      }
+    },
+    {
+      "id": "sophia-yotsuya",
+      "name": "四谷キャンパス",
+      "university": "上智大学",
+      "address": "東京都千代田区紀尾井町7-1",
+      "access": "四ツ谷駅から徒歩約5分",
+      "walkMinutes": 5,
+      "station": {
+        "name": "四ツ谷",
+        "latitude": 35.68604,
+        "longitude": 139.73064,
+        "lines": [
+          "JR中央線",
+          "JR総武線",
+          "東京メトロ丸ノ内線",
+          "東京メトロ南北線"
+        ]
+      }
+    },
+    {
+      "id": "tufs-fuchu",
+      "name": "府中キャンパス",
+      "university": "東京外国語大学",
+      "address": "東京都府中市朝日町3-11-1",
+      "access": "西武多摩川線 多磨駅から徒歩約5分",
+      "walkMinutes": 5,
+      "station": {
+        "name": "多磨",
+        "latitude": 35.67682,
+        "longitude": 139.51713,
+        "lines": [
+          "西武多摩川線"
+        ]
+      }
+    },
+    {
+      "id": "tmu-minamiosawa",
+      "name": "南大沢キャンパス",
+      "university": "東京都立大学",
+      "address": "東京都八王子市南大沢1-1",
+      "access": "南大沢駅から徒歩約5分",
+      "walkMinutes": 5,
+      "station": {
+        "name": "南大沢",
+        "latitude": 35.6141,
+        "longitude": 139.3798,
+        "lines": [
+          "京王相模原線"
+        ]
+      }
+    },
+    {
+      "id": "gakushuin-mejiro",
+      "name": "目白キャンパス",
+      "university": "学習院大学",
+      "address": "東京都豊島区目白1-5-1",
+      "access": "目白駅から徒歩1分",
+      "walkMinutes": 1,
+      "station": {
+        "name": "目白",
+        "latitude": 35.72048,
+        "longitude": 139.70623,
+        "lines": [
+          "JR山手線"
+        ]
+      }
+    },
+    {
+      "id": "tus-kagurazaka",
+      "name": "神楽坂キャンパス",
+      "university": "東京理科大学",
+      "address": "東京都新宿区神楽坂1-3",
+      "access": "飯田橋駅から徒歩約3分",
+      "walkMinutes": 3,
+      "station": {
+        "name": "飯田橋",
+        "latitude": 35.70184,
+        "longitude": 139.74514,
+        "lines": [
+          "JR中央線",
+          "JR総武線",
+          "東京メトロ南北線",
+          "東京メトロ有楽町線",
+          "東京メトロ東西線",
+          "都営大江戸線"
+        ]
+      }
+    },
+    {
+      "id": "tus-noda",
+      "name": "野田キャンパス",
+      "university": "東京理科大学",
+      "address": "千葉県野田市山崎2641",
+      "access": "東武アーバンパークライン 運河駅から徒歩約5分",
+      "walkMinutes": 5,
+      "station": {
+        "name": "運河",
+        "latitude": 35.91439,
+        "longitude": 139.90606,
+        "lines": [
+          "東武野田線"
+        ]
+      }
+    },
+    {
+      "id": "tus-katsushika",
+      "name": "葛飾キャンパス",
+      "university": "東京理科大学",
+      "address": "東京都葛飾区新宿6-3-1",
+      "access": "金町駅から徒歩約8分",
+      "walkMinutes": 8,
+      "station": {
+        "name": "金町",
+        "latitude": 35.76958,
+        "longitude": 139.87048,
+        "lines": [
+          "JR常磐線各駅停車"
+        ]
+      }
+    },
+    {
+      "id": "nihon-misakicho",
+      "name": "神田三崎町キャンパス",
+      "university": "日本大学",
+      "address": "東京都千代田区神田三崎町2-3-1",
+      "access": "水道橋駅から徒歩約3分",
+      "walkMinutes": 3,
+      "station": {
+        "name": "水道橋",
+        "latitude": 35.70204,
+        "longitude": 139.75431,
+        "lines": [
+          "JR中央線",
+          "JR総武線",
+          "都営三田線"
+        ]
+      }
+    },
+    {
+      "id": "nihon-sakurajosui",
+      "name": "文理学部キャンパス（桜上水）",
+      "university": "日本大学",
+      "address": "東京都世田谷区桜上水3-25-40",
+      "access": "下高井戸駅・桜上水駅から徒歩約8分",
+      "walkMinutes": 8,
+      "station": {
+        "name": "下高井戸",
+        "latitude": 35.66615,
+        "longitude": 139.64137,
+        "lines": [
+          "京王線",
+          "東急世田谷線"
+        ]
+      }
+    },
+    {
+      "id": "nihon-kinuta",
+      "name": "砧キャンパス",
+      "university": "日本大学",
+      "address": "東京都世田谷区砧5-2-1",
+      "access": "祖師ヶ谷大蔵駅から徒歩約12分",
+      "walkMinutes": 12,
+      "station": {
+        "name": "祖師ヶ谷大蔵",
+        "latitude": 35.64324,
+        "longitude": 139.60966,
+        "lines": [
+          "小田急小田原線"
+        ]
+      }
+    },
+    {
+      "id": "nihon-sangenjaya",
+      "name": "三軒茶屋キャンパス",
+      "university": "日本大学",
+      "address": "東京都世田谷区下馬3-34-1",
+      "access": "三軒茶屋駅から徒歩約10分",
+      "walkMinutes": 10,
+      "station": {
+        "name": "三軒茶屋",
+        "latitude": 35.64372,
+        "longitude": 139.67016,
+        "lines": [
+          "東急田園都市線",
+          "東急世田谷線"
+        ]
+      }
+    },
+    {
+      "id": "nihon-funabashi",
+      "name": "船橋キャンパス",
+      "university": "日本大学",
+      "address": "千葉県船橋市習志野台7-24-1",
+      "access": "東葉高速線 船橋日大前駅から徒歩1分",
+      "walkMinutes": 1,
+      "station": {
+        "name": "船橋日大前",
+        "latitude": 35.72693,
+        "longitude": 140.05896,
+        "lines": [
+          "東葉高速鉄道"
+        ]
+      }
+    },
+    {
+      "id": "nihon-surugadai",
+      "name": "駿河台キャンパス",
+      "university": "日本大学",
+      "address": "東京都千代田区神田駿河台1-8-14",
+      "access": "御茶ノ水駅から徒歩約3分",
+      "walkMinutes": 3,
+      "station": {
+        "name": "御茶ノ水",
+        "latitude": 35.6996,
+        "longitude": 139.76495,
+        "lines": [
+          "JR中央線",
+          "JR総武線",
+          "東京メトロ丸ノ内線"
+        ]
+      }
+    },
+    {
+      "id": "toyo-hakusan",
+      "name": "白山キャンパス",
+      "university": "東洋大学",
+      "address": "東京都文京区白山5-28-20",
+      "access": "白山駅から徒歩約5分（南北線 本駒込駅からも徒歩約5分）",
+      "walkMinutes": 5,
+      "station": {
+        "name": "白山",
+        "latitude": 35.72141,
+        "longitude": 139.75214,
+        "lines": [
+          "都営三田線"
+        ]
+      }
+    },
+    {
+      "id": "toyo-akabanedai",
+      "name": "赤羽台キャンパス",
+      "university": "東洋大学",
+      "address": "東京都北区赤羽台1-7-11",
+      "access": "赤羽駅から徒歩約8分",
+      "walkMinutes": 8,
+      "station": {
+        "name": "赤羽",
+        "latitude": 35.77803,
+        "longitude": 139.72093,
+        "lines": [
+          "JR京浜東北線",
+          "JR埼京線",
+          "JR宇都宮線",
+          "JR湘南新宿ライン",
+          "JR高崎線",
+          "JR上野東京ライン"
+        ]
+      }
+    },
+    {
+      "id": "toyo-kawagoe",
+      "name": "川越キャンパス",
+      "university": "東洋大学",
+      "address": "埼玉県川越市鯨井2100",
+      "access": "東武東上線 鶴ヶ島駅から徒歩約10分",
+      "walkMinutes": 10,
+      "station": {
+        "name": "鶴ヶ島",
+        "latitude": 35.93677,
+        "longitude": 139.42382,
+        "lines": [
+          "東武東上本線"
+        ]
+      }
+    },
+    {
+      "id": "toyo-asaka",
+      "name": "朝霞キャンパス",
+      "university": "東洋大学",
+      "address": "埼玉県朝霞市岡48-1",
+      "access": "朝霞台駅・北朝霞駅から徒歩約10分",
+      "walkMinutes": 10,
+      "station": {
+        "name": "朝霞台",
+        "latitude": 35.81433,
+        "longitude": 139.58719,
+        "lines": [
+          "東武東上本線"
+        ]
+      }
+    },
+    {
+      "id": "komazawa-komazawa",
+      "name": "駒沢キャンパス",
+      "university": "駒澤大学",
+      "address": "東京都世田谷区駒沢1-23-1",
+      "access": "駒沢大学駅から徒歩約10分",
+      "walkMinutes": 10,
+      "station": {
+        "name": "駒沢大学",
+        "latitude": 35.63347,
+        "longitude": 139.6617,
+        "lines": [
+          "東急田園都市線"
+        ]
+      }
+    },
+    {
+      "id": "senshu-kanda",
+      "name": "神田キャンパス",
+      "university": "専修大学",
+      "address": "東京都千代田区神田神保町3-8",
+      "access": "神保町駅・九段下駅から徒歩数分",
+      "walkMinutes": 3,
+      "station": {
+        "name": "神保町",
+        "latitude": 35.69597,
+        "longitude": 139.75761,
+        "lines": [
+          "東京メトロ半蔵門線",
+          "都営三田線",
+          "都営新宿線"
+        ]
+      }
+    },
+    {
+      "id": "senshu-ikuta",
+      "name": "生田キャンパス",
+      "university": "専修大学",
+      "address": "神奈川県川崎市多摩区東三田2-1-1",
+      "access": "向ヶ丘遊園駅からバス約10分（南口から徒歩約14分）",
+      "walkMinutes": 14,
+      "station": {
+        "name": "向ヶ丘遊園",
+        "latitude": 35.61727,
+        "longitude": 139.56472,
+        "lines": [
+          "小田急小田原線"
+        ]
+      }
+    },
+    {
+      "id": "waseda-waseda",
+      "name": "早稲田キャンパス",
+      "university": "早稲田大学",
+      "address": "東京都新宿区西早稲田1-6-1",
+      "access": "早稲田駅から徒歩約5分",
+      "walkMinutes": 5,
+      "station": {
+        "name": "早稲田",
+        "latitude": 35.70572,
+        "longitude": 139.72117,
+        "lines": [
+          "東京メトロ東西線"
+        ]
+      }
+    },
+    {
+      "id": "waseda-toyama",
+      "name": "戸山キャンパス",
+      "university": "早稲田大学",
+      "address": "東京都新宿区戸山1-24-1",
+      "access": "早稲田駅から徒歩約3分",
+      "walkMinutes": 3,
+      "station": {
+        "name": "早稲田",
+        "latitude": 35.70572,
+        "longitude": 139.72117,
+        "lines": [
+          "東京メトロ東西線"
+        ]
+      }
+    },
+    {
+      "id": "waseda-nishiwaseda",
+      "name": "西早稲田キャンパス",
+      "university": "早稲田大学",
+      "address": "東京都新宿区大久保3-4-1",
+      "access": "西早稲田駅直結",
+      "walkMinutes": 1,
+      "station": {
+        "name": "西早稲田",
+        "latitude": 35.7082,
+        "longitude": 139.7091,
+        "lines": [
+          "東京メトロ副都心線"
+        ]
+      }
+    },
+    {
+      "id": "waseda-tokorozawa",
+      "name": "所沢キャンパス",
+      "university": "早稲田大学",
+      "address": "埼玉県所沢市三ケ島2-579-15",
+      "access": "小手指駅からバス約15分",
+      "walkMinutes": 15,
+      "station": {
+        "name": "小手指",
+        "latitude": 35.79325,
+        "longitude": 139.42487,
+        "lines": [
+          "西武池袋線"
+        ]
+      }
+    },
+    {
+      "id": "keio-hiyoshi",
+      "name": "日吉キャンパス",
+      "university": "慶應義塾大学",
+      "address": "神奈川県横浜市港北区日吉4-1-1",
+      "access": "日吉駅から徒歩約1分",
+      "walkMinutes": 1,
+      "station": {
+        "name": "日吉",
+        "latitude": 35.55354,
+        "longitude": 139.64688,
+        "lines": [
+          "東急東横線",
+          "東急目黒線",
+          "横浜市グリーンライン"
+        ]
+      }
+    },
+    {
+      "id": "keio-mita",
+      "name": "三田キャンパス",
+      "university": "慶應義塾大学",
+      "address": "東京都港区三田2-15-45",
+      "access": "田町駅から徒歩約8分（都営 三田駅から徒歩約7分）",
+      "walkMinutes": 8,
+      "station": {
+        "name": "田町",
+        "latitude": 35.64576,
+        "longitude": 139.74758,
+        "lines": [
+          "JR山手線",
+          "JR京浜東北線"
+        ]
+      }
+    },
+    {
+      "id": "keio-yagami",
+      "name": "矢上キャンパス",
+      "university": "慶應義塾大学",
+      "address": "神奈川県横浜市港北区日吉3-14-1",
+      "access": "日吉駅から徒歩約15分",
+      "walkMinutes": 15,
+      "station": {
+        "name": "日吉",
+        "latitude": 35.55354,
+        "longitude": 139.64688,
+        "lines": [
+          "東急東横線",
+          "東急目黒線",
+          "横浜市グリーンライン"
+        ]
+      }
+    },
+    {
+      "id": "keio-sfc",
+      "name": "湘南藤沢キャンパス",
+      "university": "慶應義塾大学",
+      "address": "神奈川県藤沢市遠藤5322",
+      "access": "湘南台駅からバス約15分",
+      "walkMinutes": 15,
+      "station": {
+        "name": "湘南台",
+        "latitude": 35.3963,
+        "longitude": 139.46681,
+        "lines": [
+          "小田急江ノ島線",
+          "相鉄いずみ野線",
+          "横浜市ブルーライン"
+        ]
+      }
+    },
+    {
+      "id": "keio-shinanomachi",
+      "name": "信濃町キャンパス",
+      "university": "慶應義塾大学",
+      "address": "東京都新宿区信濃町35",
+      "access": "信濃町駅から徒歩約1分",
+      "walkMinutes": 1,
+      "station": {
+        "name": "信濃町",
+        "latitude": 35.68008,
+        "longitude": 139.72061,
+        "lines": [
+          "JR総武線"
+        ]
+      }
+    },
+    {
+      "id": "keio-shiba",
+      "name": "芝共立キャンパス",
+      "university": "慶應義塾大学",
+      "address": "東京都港区芝公園1-5-30",
+      "access": "御成門駅から徒歩約2分",
+      "walkMinutes": 2,
+      "station": {
+        "name": "御成門",
+        "latitude": 35.66121,
+        "longitude": 139.75137,
+        "lines": [
+          "都営三田線"
+        ]
+      }
+    },
+    {
+      "id": "hosei-ichigaya",
+      "name": "市ケ谷キャンパス",
+      "university": "法政大学",
+      "address": "東京都千代田区富士見2-17-1",
+      "access": "市ケ谷駅・飯田橋駅から徒歩約10分",
+      "walkMinutes": 10,
+      "station": {
+        "name": "市ケ谷",
+        "latitude": 35.69111,
+        "longitude": 139.73524,
+        "lines": [
+          "JR中央線",
+          "東京メトロ南北線"
+        ]
+      }
+    },
+    {
+      "id": "hosei-tama",
+      "name": "多摩キャンパス",
+      "university": "法政大学",
+      "address": "東京都町田市相原町4342",
+      "access": "めじろ台駅からバス約10分",
+      "walkMinutes": 10,
+      "station": {
+        "name": "めじろ台",
+        "latitude": 35.64368,
+        "longitude": 139.31163,
+        "lines": [
+          "京王高尾線"
+        ]
+      }
+    },
+    {
+      "id": "hosei-koganei",
+      "name": "小金井キャンパス",
+      "university": "法政大学",
+      "address": "東京都小金井市梶野町3-7-2",
+      "access": "東小金井駅から徒歩約15分",
+      "walkMinutes": 15,
+      "station": {
+        "name": "東小金井",
+        "latitude": 35.70069,
+        "longitude": 139.52484,
+        "lines": [
+          "JR中央線"
+        ]
+      }
+    },
+    {
+      "id": "rikkyo-ikebukuro",
+      "name": "池袋キャンパス",
+      "university": "立教大学",
+      "address": "東京都豊島区西池袋3-34-1",
+      "access": "池袋駅西口から徒歩約7分",
+      "walkMinutes": 7,
+      "station": {
+        "name": "池袋",
+        "latitude": 35.7295,
+        "longitude": 139.7109,
+        "lines": [
+          "JR山手線",
+          "JR埼京線",
+          "西武池袋線",
+          "東武東上線"
+        ]
+      }
+    },
+    {
+      "id": "rikkyo-niiza",
+      "name": "新座キャンパス",
+      "university": "立教大学",
+      "address": "埼玉県新座市北野1-2-26",
+      "access": "志木駅から徒歩約15分",
+      "walkMinutes": 15,
+      "station": {
+        "name": "志木",
+        "latitude": 35.83607,
+        "longitude": 139.58022,
+        "lines": [
+          "東武東上線"
+        ]
+      }
+    }
+  ],
+  "links": [
+    {
+      "examId": "hitu-zenki-a",
+      "campusId": "hitu-kunitachi",
+      "who": null
+    },
+    {
+      "examId": "hitu-zenki-sds",
+      "campusId": "hitu-kunitachi",
+      "who": null
+    },
+    {
+      "examId": "isct-zenki",
+      "campusId": "isct-ookayama",
+      "who": "1年次（2年次以降は系によりすずかけ台の場合あり）"
+    },
+    {
+      "examId": "ynu-zenki",
+      "campusId": "ynu-tokiwadai",
+      "who": null
+    },
+    {
+      "examId": "ynu-koki",
+      "campusId": "ynu-tokiwadai",
+      "who": null
+    },
+    {
+      "examId": "chiba-zenki",
+      "campusId": "chiba-nishichiba",
+      "who": "多くの学部（医・薬・看護は亥鼻、園芸は松戸）"
+    },
+    {
+      "examId": "chiba-koki",
+      "campusId": "chiba-nishichiba",
+      "who": "多くの学部（医・薬・看護は亥鼻、園芸は松戸）"
+    },
+    {
+      "examId": "chuo-5gakubu",
+      "campusId": "chuo-myogadani",
+      "who": "法学部"
+    },
+    {
+      "examId": "chuo-5gakubu",
+      "campusId": "chuo-tama",
+      "who": "経済・商・文・総合政策学部"
+    },
+    {
+      "examId": "chuo-law",
+      "campusId": "chuo-myogadani",
+      "who": null
+    },
+    {
+      "examId": "chuo-econ-1",
+      "campusId": "chuo-tama",
+      "who": null
+    },
+    {
+      "examId": "chuo-com-a",
+      "campusId": "chuo-tama",
+      "who": null
+    },
+    {
+      "examId": "chuo-com-b",
+      "campusId": "chuo-tama",
+      "who": null
+    },
+    {
+      "examId": "chuo-sci",
+      "campusId": "chuo-korakuen",
+      "who": null
+    },
+    {
+      "examId": "chuo-sci-ct",
+      "campusId": "chuo-korakuen",
+      "who": null
+    },
+    {
+      "examId": "chuo-lit",
+      "campusId": "chuo-tama",
+      "who": null
+    },
+    {
+      "examId": "chuo-policy",
+      "campusId": "chuo-tama",
+      "who": null
+    },
+    {
+      "examId": "chuo-gm",
+      "campusId": "chuo-tama",
+      "who": null
+    },
+    {
+      "examId": "chuo-gi",
+      "campusId": "chuo-ichigaya",
+      "who": null
+    },
+    {
+      "examId": "meiji-zengaku-law",
+      "campusId": "meiji-izumi",
+      "who": "1・2年"
+    },
+    {
+      "examId": "meiji-zengaku-law",
+      "campusId": "meiji-surugadai",
+      "who": "3・4年"
+    },
+    {
+      "examId": "meiji-zengaku-com",
+      "campusId": "meiji-izumi",
+      "who": "1・2年"
+    },
+    {
+      "examId": "meiji-zengaku-com",
+      "campusId": "meiji-surugadai",
+      "who": "3・4年"
+    },
+    {
+      "examId": "meiji-zengaku-lit",
+      "campusId": "meiji-izumi",
+      "who": "1・2年"
+    },
+    {
+      "examId": "meiji-zengaku-lit",
+      "campusId": "meiji-surugadai",
+      "who": "3・4年"
+    },
+    {
+      "examId": "meiji-gakubu-law",
+      "campusId": "meiji-izumi",
+      "who": "1・2年"
+    },
+    {
+      "examId": "meiji-gakubu-law",
+      "campusId": "meiji-surugadai",
+      "who": "3・4年"
+    },
+    {
+      "examId": "meiji-gakubu-com",
+      "campusId": "meiji-izumi",
+      "who": "1・2年"
+    },
+    {
+      "examId": "meiji-gakubu-com",
+      "campusId": "meiji-surugadai",
+      "who": "3・4年"
+    },
+    {
+      "examId": "meiji-gakubu-pol",
+      "campusId": "meiji-izumi",
+      "who": "1・2年"
+    },
+    {
+      "examId": "meiji-gakubu-pol",
+      "campusId": "meiji-surugadai",
+      "who": "3・4年"
+    },
+    {
+      "examId": "meiji-gakubu-lit",
+      "campusId": "meiji-izumi",
+      "who": "1・2年"
+    },
+    {
+      "examId": "meiji-gakubu-lit",
+      "campusId": "meiji-surugadai",
+      "who": "3・4年"
+    },
+    {
+      "examId": "meiji-gakubu-sci",
+      "campusId": "meiji-ikuta",
+      "who": null
+    },
+    {
+      "examId": "meiji-gakubu-agr",
+      "campusId": "meiji-ikuta",
+      "who": null
+    },
+    {
+      "examId": "meiji-gakubu-bus",
+      "campusId": "meiji-izumi",
+      "who": "1・2年"
+    },
+    {
+      "examId": "meiji-gakubu-bus",
+      "campusId": "meiji-surugadai",
+      "who": "3・4年"
+    },
+    {
+      "examId": "meiji-gakubu-ic",
+      "campusId": "meiji-izumi",
+      "who": "1・2年"
+    },
+    {
+      "examId": "meiji-gakubu-ic",
+      "campusId": "meiji-surugadai",
+      "who": "3・4年"
+    },
+    {
+      "examId": "meiji-gakubu-gjs",
+      "campusId": "meiji-nakano",
+      "who": null
+    },
+    {
+      "examId": "meiji-gakubu-ims",
+      "campusId": "meiji-nakano",
+      "who": null
+    },
+    {
+      "examId": "aoyama-zengaku",
+      "campusId": "aoyama-aoyama",
+      "who": "文・教育人間科学・経済・法・経営・国際政治経済・総合文化政策"
+    },
+    {
+      "examId": "aoyama-zengaku",
+      "campusId": "aoyama-sagamihara",
+      "who": "理工・社会情報・地球社会共生・コミュニティ人間科学"
+    },
+    {
+      "examId": "aoyama-kobetsu-sccs",
+      "campusId": "aoyama-sagamihara",
+      "who": null
+    },
+    {
+      "examId": "aoyama-kobetsu-sccs-policy",
+      "campusId": "aoyama-aoyama",
+      "who": null
+    },
+    {
+      "examId": "aoyama-kobetsu-sci-a",
+      "campusId": "aoyama-sagamihara",
+      "who": null
+    },
+    {
+      "examId": "aoyama-kobetsu-sci-b",
+      "campusId": "aoyama-sagamihara",
+      "who": null
+    },
+    {
+      "examId": "aoyama-kobetsu-comm",
+      "campusId": "aoyama-sagamihara",
+      "who": null
+    },
+    {
+      "examId": "aoyama-kobetsu-lit-13",
+      "campusId": "aoyama-aoyama",
+      "who": null
+    },
+    {
+      "examId": "aoyama-kobetsu-lit-14",
+      "campusId": "aoyama-aoyama",
+      "who": null
+    },
+    {
+      "examId": "aoyama-kobetsu-edu",
+      "campusId": "aoyama-aoyama",
+      "who": null
+    },
+    {
+      "examId": "aoyama-kobetsu-ds",
+      "campusId": "aoyama-aoyama",
+      "who": null
+    },
+    {
+      "examId": "aoyama-kobetsu-bus",
+      "campusId": "aoyama-aoyama",
+      "who": null
+    },
+    {
+      "examId": "aoyama-kobetsu-sipec",
+      "campusId": "aoyama-aoyama",
+      "who": null
+    },
+    {
+      "examId": "aoyama-kobetsu-law",
+      "campusId": "aoyama-aoyama",
+      "who": null
+    },
+    {
+      "examId": "aoyama-kobetsu-gsc",
+      "campusId": "aoyama-sagamihara",
+      "who": null
+    },
+    {
+      "examId": "aoyama-kobetsu-econ",
+      "campusId": "aoyama-aoyama",
+      "who": null
+    },
+    {
+      "examId": "sophia-teap",
+      "campusId": "sophia-yotsuya",
+      "who": null
+    },
+    {
+      "examId": "sophia-heiyo-lit-a",
+      "campusId": "sophia-yotsuya",
+      "who": null
+    },
+    {
+      "examId": "sophia-heiyo-lit-b",
+      "campusId": "sophia-yotsuya",
+      "who": null
+    },
+    {
+      "examId": "sophia-heiyo-hs",
+      "campusId": "sophia-yotsuya",
+      "who": null
+    },
+    {
+      "examId": "sophia-heiyo-law",
+      "campusId": "sophia-yotsuya",
+      "who": null
+    },
+    {
+      "examId": "sophia-heiyo-econ",
+      "campusId": "sophia-yotsuya",
+      "who": null
+    },
+    {
+      "examId": "sophia-heiyo-mgmt",
+      "campusId": "sophia-yotsuya",
+      "who": null
+    },
+    {
+      "examId": "sophia-heiyo-fl",
+      "campusId": "sophia-yotsuya",
+      "who": null
+    },
+    {
+      "examId": "sophia-heiyo-gs",
+      "campusId": "sophia-yotsuya",
+      "who": null
+    },
+    {
+      "examId": "sophia-heiyo-sci",
+      "campusId": "sophia-yotsuya",
+      "who": null
+    },
+    {
+      "examId": "tufs-zenki",
+      "campusId": "tufs-fuchu",
+      "who": null
+    },
+    {
+      "examId": "tmu-zenki-bun",
+      "campusId": "tmu-minamiosawa",
+      "who": null
+    },
+    {
+      "examId": "tmu-zenki-ri",
+      "campusId": "tmu-minamiosawa",
+      "who": "1年次（システムデザインは3年から日野、健康福祉は2年から荒川）"
+    },
+    {
+      "examId": "tmu-koki",
+      "campusId": "tmu-minamiosawa",
+      "who": "1年次（学部により2年次以降は日野・荒川）"
+    },
+    {
+      "examId": "gakushuin-core-intl-culture",
+      "campusId": "gakushuin-mejiro",
+      "who": null
+    },
+    {
+      "examId": "gakushuin-core-econ",
+      "campusId": "gakushuin-mejiro",
+      "who": null
+    },
+    {
+      "examId": "gakushuin-core-sci",
+      "campusId": "gakushuin-mejiro",
+      "who": null
+    },
+    {
+      "examId": "gakushuin-core-lit",
+      "campusId": "gakushuin-mejiro",
+      "who": null
+    },
+    {
+      "examId": "gakushuin-core-law",
+      "campusId": "gakushuin-mejiro",
+      "who": null
+    },
+    {
+      "examId": "gakushuin-core-intl-soc",
+      "campusId": "gakushuin-mejiro",
+      "who": null
+    },
+    {
+      "examId": "tus-b-mgmt",
+      "campusId": "tus-kagurazaka",
+      "who": "国際デザイン経営学科は1年次のみ北海道・長万部"
+    },
+    {
+      "examId": "tus-b-souiki-ri",
+      "campusId": "tus-noda",
+      "who": null
+    },
+    {
+      "examId": "tus-b-souiki-info",
+      "campusId": "tus-noda",
+      "who": null
+    },
+    {
+      "examId": "tus-b-adv",
+      "campusId": "tus-katsushika",
+      "who": null
+    },
+    {
+      "examId": "tus-b-sci1",
+      "campusId": "tus-kagurazaka",
+      "who": null
+    },
+    {
+      "examId": "tus-b-souiki-ri2",
+      "campusId": "tus-noda",
+      "who": null
+    },
+    {
+      "examId": "tus-b-pharm",
+      "campusId": "tus-katsushika",
+      "who": null
+    },
+    {
+      "examId": "tus-b-eng",
+      "campusId": "tus-katsushika",
+      "who": null
+    },
+    {
+      "examId": "nihon-n1-law",
+      "campusId": "nihon-misakicho",
+      "who": null
+    },
+    {
+      "examId": "nihon-n1-bunri",
+      "campusId": "nihon-sakurajosui",
+      "who": null
+    },
+    {
+      "examId": "nihon-n1-econ",
+      "campusId": "nihon-misakicho",
+      "who": null
+    },
+    {
+      "examId": "nihon-n1-com",
+      "campusId": "nihon-kinuta",
+      "who": null
+    },
+    {
+      "examId": "nihon-n1-kiki",
+      "campusId": "nihon-sangenjaya",
+      "who": null
+    },
+    {
+      "examId": "nihon-n1-sci",
+      "campusId": "nihon-funabashi",
+      "who": "1年次（一部の学科は4年間）"
+    },
+    {
+      "examId": "nihon-n1-sci",
+      "campusId": "nihon-surugadai",
+      "who": "2年次以降（多くの学科）"
+    },
+    {
+      "examId": "toyo-zenki-02-08",
+      "campusId": "toyo-hakusan",
+      "who": "文・経済・経営・法・社会・国際・国際観光"
+    },
+    {
+      "examId": "toyo-zenki-02-08",
+      "campusId": "toyo-akabanedai",
+      "who": "情報連携・福祉社会デザイン・健康スポーツ科学"
+    },
+    {
+      "examId": "toyo-zenki-02-08",
+      "campusId": "toyo-kawagoe",
+      "who": "理工・総合情報・環境イノベーション"
+    },
+    {
+      "examId": "toyo-zenki-02-08",
+      "campusId": "toyo-asaka",
+      "who": "生命科学・食環境科学"
+    },
+    {
+      "examId": "toyo-zenki-02-09",
+      "campusId": "toyo-hakusan",
+      "who": "文・経済・経営・法・社会・国際・国際観光"
+    },
+    {
+      "examId": "toyo-zenki-02-09",
+      "campusId": "toyo-akabanedai",
+      "who": "情報連携・福祉社会デザイン・健康スポーツ科学"
+    },
+    {
+      "examId": "toyo-zenki-02-09",
+      "campusId": "toyo-kawagoe",
+      "who": "理工・総合情報・環境イノベーション"
+    },
+    {
+      "examId": "toyo-zenki-02-09",
+      "campusId": "toyo-asaka",
+      "who": "生命科学・食環境科学"
+    },
+    {
+      "examId": "toyo-zenki-02-10",
+      "campusId": "toyo-hakusan",
+      "who": "文・経済・経営・法・社会・国際・国際観光"
+    },
+    {
+      "examId": "toyo-zenki-02-10",
+      "campusId": "toyo-akabanedai",
+      "who": "情報連携・福祉社会デザイン・健康スポーツ科学"
+    },
+    {
+      "examId": "toyo-zenki-02-10",
+      "campusId": "toyo-kawagoe",
+      "who": "理工・総合情報・環境イノベーション"
+    },
+    {
+      "examId": "toyo-zenki-02-10",
+      "campusId": "toyo-asaka",
+      "who": "生命科学・食環境科学"
+    },
+    {
+      "examId": "toyo-zenki-02-11",
+      "campusId": "toyo-hakusan",
+      "who": "文・経済・経営・法・社会・国際・国際観光"
+    },
+    {
+      "examId": "toyo-zenki-02-11",
+      "campusId": "toyo-akabanedai",
+      "who": "情報連携・福祉社会デザイン・健康スポーツ科学"
+    },
+    {
+      "examId": "toyo-zenki-02-11",
+      "campusId": "toyo-kawagoe",
+      "who": "理工・総合情報・環境イノベーション"
+    },
+    {
+      "examId": "toyo-zenki-02-11",
+      "campusId": "toyo-asaka",
+      "who": "生命科学・食環境科学"
+    },
+    {
+      "examId": "toyo-koki",
+      "campusId": "toyo-hakusan",
+      "who": "文・経済・経営・法・社会・国際・国際観光"
+    },
+    {
+      "examId": "toyo-koki",
+      "campusId": "toyo-akabanedai",
+      "who": "情報連携・福祉社会デザイン・健康スポーツ科学"
+    },
+    {
+      "examId": "toyo-koki",
+      "campusId": "toyo-kawagoe",
+      "who": "理工・総合情報・環境イノベーション"
+    },
+    {
+      "examId": "toyo-koki",
+      "campusId": "toyo-asaka",
+      "who": "生命科学・食環境科学"
+    },
+    {
+      "examId": "komazawa-zengaku",
+      "campusId": "komazawa-komazawa",
+      "who": null
+    },
+    {
+      "examId": "senshu-zengaku-02-09",
+      "campusId": "senshu-kanda",
+      "who": "法・商・国際コミュニケーション"
+    },
+    {
+      "examId": "senshu-zengaku-02-09",
+      "campusId": "senshu-ikuta",
+      "who": "経済・経営・文・人間科学・ネットワーク情報"
+    },
+    {
+      "examId": "senshu-zengaku-02-12",
+      "campusId": "senshu-kanda",
+      "who": "法・商・国際コミュニケーション"
+    },
+    {
+      "examId": "senshu-zengaku-02-12",
+      "campusId": "senshu-ikuta",
+      "who": "経済・経営・文・人間科学・ネットワーク情報"
+    },
+    {
+      "examId": "waseda-pse",
+      "campusId": "waseda-waseda",
+      "who": null
+    },
+    {
+      "examId": "waseda-law",
+      "campusId": "waseda-waseda",
+      "who": null
+    },
+    {
+      "examId": "waseda-edu",
+      "campusId": "waseda-waseda",
+      "who": null
+    },
+    {
+      "examId": "waseda-com",
+      "campusId": "waseda-waseda",
+      "who": null
+    },
+    {
+      "examId": "waseda-sss",
+      "campusId": "waseda-waseda",
+      "who": null
+    },
+    {
+      "examId": "waseda-sils",
+      "campusId": "waseda-waseda",
+      "who": null
+    },
+    {
+      "examId": "waseda-cms",
+      "campusId": "waseda-toyama",
+      "who": null
+    },
+    {
+      "examId": "waseda-hss",
+      "campusId": "waseda-toyama",
+      "who": null
+    },
+    {
+      "examId": "waseda-fse",
+      "campusId": "waseda-nishiwaseda",
+      "who": null
+    },
+    {
+      "examId": "waseda-cse",
+      "campusId": "waseda-nishiwaseda",
+      "who": null
+    },
+    {
+      "examId": "waseda-ase",
+      "campusId": "waseda-nishiwaseda",
+      "who": null
+    },
+    {
+      "examId": "waseda-hum",
+      "campusId": "waseda-tokorozawa",
+      "who": null
+    },
+    {
+      "examId": "waseda-sps",
+      "campusId": "waseda-tokorozawa",
+      "who": null
+    },
+    {
+      "examId": "keio-let",
+      "campusId": "keio-hiyoshi",
+      "who": "1年"
+    },
+    {
+      "examId": "keio-let",
+      "campusId": "keio-mita",
+      "who": "2〜4年"
+    },
+    {
+      "examId": "keio-econ",
+      "campusId": "keio-hiyoshi",
+      "who": "1・2年"
+    },
+    {
+      "examId": "keio-econ",
+      "campusId": "keio-mita",
+      "who": "3・4年"
+    },
+    {
+      "examId": "keio-law",
+      "campusId": "keio-hiyoshi",
+      "who": "1・2年"
+    },
+    {
+      "examId": "keio-law",
+      "campusId": "keio-mita",
+      "who": "3・4年"
+    },
+    {
+      "examId": "keio-bus",
+      "campusId": "keio-hiyoshi",
+      "who": "1・2年"
+    },
+    {
+      "examId": "keio-bus",
+      "campusId": "keio-mita",
+      "who": "3・4年"
+    },
+    {
+      "examId": "keio-med",
+      "campusId": "keio-hiyoshi",
+      "who": "1年"
+    },
+    {
+      "examId": "keio-med",
+      "campusId": "keio-shinanomachi",
+      "who": "2年以降"
+    },
+    {
+      "examId": "keio-st",
+      "campusId": "keio-hiyoshi",
+      "who": "1・2年"
+    },
+    {
+      "examId": "keio-st",
+      "campusId": "keio-yagami",
+      "who": "3年以降"
+    },
+    {
+      "examId": "keio-sfc-ps",
+      "campusId": "keio-sfc",
+      "who": null
+    },
+    {
+      "examId": "keio-sfc-ei",
+      "campusId": "keio-sfc",
+      "who": null
+    },
+    {
+      "examId": "keio-nurs",
+      "campusId": "keio-sfc",
+      "who": "主なキャンパス（学年により信濃町）"
+    },
+    {
+      "examId": "keio-pharm",
+      "campusId": "keio-hiyoshi",
+      "who": "1年"
+    },
+    {
+      "examId": "keio-pharm",
+      "campusId": "keio-shiba",
+      "who": "2年以降"
+    },
+    {
+      "examId": "hosei-t",
+      "campusId": "hosei-ichigaya",
+      "who": "法・文・経営・国際文化・人間環境・キャリアデザイン・GIS・デザイン工"
+    },
+    {
+      "examId": "hosei-t",
+      "campusId": "hosei-tama",
+      "who": "経済・社会・現代福祉・スポーツ健康"
+    },
+    {
+      "examId": "hosei-t",
+      "campusId": "hosei-koganei",
+      "who": "情報科・理工・生命科"
+    },
+    {
+      "examId": "hosei-a-law1",
+      "campusId": "hosei-ichigaya",
+      "who": null
+    },
+    {
+      "examId": "hosei-a-law2",
+      "campusId": "hosei-ichigaya",
+      "who": null
+    },
+    {
+      "examId": "hosei-a-lit1",
+      "campusId": "hosei-ichigaya",
+      "who": null
+    },
+    {
+      "examId": "hosei-a-lit2",
+      "campusId": "hosei-ichigaya",
+      "who": null
+    },
+    {
+      "examId": "hosei-a-econ1",
+      "campusId": "hosei-tama",
+      "who": null
+    },
+    {
+      "examId": "hosei-a-econ2",
+      "campusId": "hosei-tama",
+      "who": null
+    },
+    {
+      "examId": "hosei-a-soc1",
+      "campusId": "hosei-tama",
+      "who": null
+    },
+    {
+      "examId": "hosei-a-soc2",
+      "campusId": "hosei-tama",
+      "who": null
+    },
+    {
+      "examId": "hosei-a-bus1",
+      "campusId": "hosei-ichigaya",
+      "who": null
+    },
+    {
+      "examId": "hosei-a-bus2",
+      "campusId": "hosei-ichigaya",
+      "who": null
+    },
+    {
+      "examId": "hosei-a-ic",
+      "campusId": "hosei-ichigaya",
+      "who": null
+    },
+    {
+      "examId": "hosei-a-hes",
+      "campusId": "hosei-ichigaya",
+      "who": null
+    },
+    {
+      "examId": "hosei-a-sw",
+      "campusId": "hosei-tama",
+      "who": null
+    },
+    {
+      "examId": "hosei-a-cd",
+      "campusId": "hosei-ichigaya",
+      "who": null
+    },
+    {
+      "examId": "hosei-a-gis",
+      "campusId": "hosei-ichigaya",
+      "who": null
+    },
+    {
+      "examId": "hosei-a-shs",
+      "campusId": "hosei-tama",
+      "who": null
+    },
+    {
+      "examId": "hosei-a-cis1",
+      "campusId": "hosei-koganei",
+      "who": null
+    },
+    {
+      "examId": "hosei-a-cis2",
+      "campusId": "hosei-koganei",
+      "who": null
+    },
+    {
+      "examId": "hosei-a-de1",
+      "campusId": "hosei-ichigaya",
+      "who": null
+    },
+    {
+      "examId": "hosei-a-de2",
+      "campusId": "hosei-ichigaya",
+      "who": null
+    },
+    {
+      "examId": "hosei-a-sci1",
+      "campusId": "hosei-koganei",
+      "who": null
+    },
+    {
+      "examId": "hosei-a-sci2",
+      "campusId": "hosei-koganei",
+      "who": null
+    },
+    {
+      "examId": "hosei-a-bio1",
+      "campusId": "hosei-koganei",
+      "who": null
+    },
+    {
+      "examId": "hosei-a-bio2",
+      "campusId": "hosei-koganei",
+      "who": null
+    },
+    {
+      "examId": "rikkyo-0206",
+      "campusId": "rikkyo-ikebukuro",
+      "who": "観光・コミュニティ福祉・現代心理・スポーツウエルネス以外の学部"
+    },
+    {
+      "examId": "rikkyo-0206",
+      "campusId": "rikkyo-niiza",
+      "who": "観光・コミュニティ福祉・現代心理・スポーツウエルネス学部"
+    },
+    {
+      "examId": "rikkyo-0208",
+      "campusId": "rikkyo-ikebukuro",
+      "who": "観光・コミュニティ福祉・現代心理・スポーツウエルネス以外の学部"
+    },
+    {
+      "examId": "rikkyo-0208",
+      "campusId": "rikkyo-niiza",
+      "who": "観光・コミュニティ福祉・現代心理・スポーツウエルネス学部"
+    },
+    {
+      "examId": "rikkyo-0209",
+      "campusId": "rikkyo-ikebukuro",
+      "who": "観光・コミュニティ福祉・現代心理・スポーツウエルネス以外の学部"
+    },
+    {
+      "examId": "rikkyo-0209",
+      "campusId": "rikkyo-niiza",
+      "who": "観光・コミュニティ福祉・現代心理・スポーツウエルネス学部"
+    },
+    {
+      "examId": "rikkyo-0211",
+      "campusId": "rikkyo-ikebukuro",
+      "who": null
+    },
+    {
+      "examId": "rikkyo-0212",
+      "campusId": "rikkyo-ikebukuro",
+      "who": "観光・コミュニティ福祉・現代心理・スポーツウエルネス以外の学部"
+    },
+    {
+      "examId": "rikkyo-0212",
+      "campusId": "rikkyo-niiza",
+      "who": "観光・コミュニティ福祉・現代心理・スポーツウエルネス学部"
+    },
+    {
+      "examId": "rikkyo-0213",
+      "campusId": "rikkyo-ikebukuro",
+      "who": "観光・コミュニティ福祉・現代心理・スポーツウエルネス以外の学部"
+    },
+    {
+      "examId": "rikkyo-0213",
+      "campusId": "rikkyo-niiza",
+      "who": "観光・コミュニティ福祉・現代心理・スポーツウエルネス学部"
+    }
+  ]
+}
