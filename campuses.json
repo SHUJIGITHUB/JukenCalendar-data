@@ -907,6 +907,176 @@
           "JR総武線"
         ]
       }
+    },
+    {
+      "id": "seikei-kichijoji",
+      "name": "吉祥寺キャンパス",
+      "university": "成蹊大学",
+      "address": "東京都武蔵野市吉祥寺北町3-3-1",
+      "access": "吉祥寺駅から徒歩約15分（北口から関東バス約5分「成蹊学園前」下車）",
+      "walkMinutes": 15,
+      "station": {
+        "name": "吉祥寺",
+        "latitude": 35.70314,
+        "longitude": 139.57981,
+        "lines": [
+          "JR中央線",
+          "東京メトロ東西線",
+          "京王井の頭線"
+        ]
+      }
+    },
+    {
+      "id": "seijo-seijo",
+      "name": "成城大学キャンパス",
+      "university": "成城大学",
+      "address": "東京都世田谷区成城6-1-20",
+      "access": "成城学園前駅から徒歩約4分",
+      "walkMinutes": 4,
+      "station": {
+        "name": "成城学園前",
+        "latitude": 35.6401,
+        "longitude": 139.59881,
+        "lines": [
+          "小田急小田原線"
+        ]
+      }
+    },
+    {
+      "id": "mg-shirokane",
+      "name": "白金キャンパス",
+      "university": "明治学院大学",
+      "address": "東京都港区白金台1-2-37",
+      "access": "白金台駅（2番出口）から徒歩約7分",
+      "walkMinutes": 7,
+      "station": {
+        "name": "白金台",
+        "latitude": 35.6379,
+        "longitude": 139.7261,
+        "lines": [
+          "東京メトロ南北線",
+          "都営三田線"
+        ]
+      }
+    },
+    {
+      "id": "mg-yokohama",
+      "name": "横浜キャンパス",
+      "university": "明治学院大学",
+      "address": "神奈川県横浜市戸塚区上倉田町1518",
+      "access": "戸塚駅からバス約10分（直通急行）",
+      "walkMinutes": 10,
+      "station": {
+        "name": "戸塚",
+        "latitude": 35.40055,
+        "longitude": 139.53422,
+        "lines": [
+          "JR東海道線",
+          "JR横須賀線",
+          "横浜市営地下鉄ブルーライン"
+        ]
+      }
+    },
+    {
+      "id": "kokugakuin-shibuya",
+      "name": "渋谷キャンパス",
+      "university": "國學院大學",
+      "address": "東京都渋谷区東4-10-28",
+      "access": "渋谷駅から徒歩約13分",
+      "walkMinutes": 13,
+      "station": {
+        "name": "渋谷",
+        "latitude": 35.65858,
+        "longitude": 139.70152,
+        "lines": [
+          "JR山手線",
+          "東京メトロ",
+          "東急",
+          "京王井の頭線"
+        ]
+      }
+    },
+    {
+      "id": "kokugakuin-tamaplaza",
+      "name": "横浜たまプラーザキャンパス",
+      "university": "國學院大學",
+      "address": "神奈川県横浜市青葉区新石川3-22-1",
+      "access": "たまプラーザ駅南口から徒歩約5分",
+      "walkMinutes": 5,
+      "station": {
+        "name": "たまプラーザ",
+        "latitude": 35.57734,
+        "longitude": 139.55829,
+        "lines": [
+          "東急田園都市線"
+        ]
+      }
+    },
+    {
+      "id": "dokkyo-soka",
+      "name": "草加キャンパス",
+      "university": "獨協大学",
+      "address": "埼玉県草加市学園町1-1",
+      "access": "獨協大学前〈草加松原〉駅西口から徒歩約5分（各駅停車のみ停車）",
+      "walkMinutes": 5,
+      "station": {
+        "name": "獨協大学前〈草加松原〉",
+        "latitude": 35.84332,
+        "longitude": 139.80067,
+        "lines": [
+          "東武スカイツリーライン"
+        ]
+      }
+    },
+    {
+      "id": "asia-musashino",
+      "name": "武蔵野キャンパス",
+      "university": "亜細亜大学",
+      "address": "東京都武蔵野市境5-8",
+      "access": "武蔵境駅（北口またはnonowa口）から徒歩約12分",
+      "walkMinutes": 12,
+      "station": {
+        "name": "武蔵境",
+        "latitude": 35.70214,
+        "longitude": 139.54365,
+        "lines": [
+          "JR中央線",
+          "西武多摩川線"
+        ]
+      }
+    },
+    {
+      "id": "teikyo-hachioji",
+      "name": "八王子キャンパス",
+      "university": "帝京大学",
+      "address": "東京都八王子市大塚359",
+      "access": "高幡不動駅から京王バス約11分（聖蹟桜ヶ丘駅からバス約15分）",
+      "walkMinutes": 11,
+      "station": {
+        "name": "高幡不動",
+        "latitude": 35.66244,
+        "longitude": 139.41269,
+        "lines": [
+          "京王線",
+          "多摩モノレール"
+        ]
+      }
+    },
+    {
+      "id": "teikyo-itabashi",
+      "name": "板橋キャンパス",
+      "university": "帝京大学",
+      "address": "東京都板橋区加賀2-11-1",
+      "access": "十条駅北口から徒歩約12分",
+      "walkMinutes": 12,
+      "station": {
+        "name": "十条",
+        "latitude": 35.76027,
+        "longitude": 139.72228,
+        "lines": [
+          "JR埼京線"
+        ]
+      }
     }
   ],
   "links": [
@@ -1893,6 +2063,361 @@
     {
       "examId": "tsuda-b",
       "campusId": "tsuda-kodaira",
+      "who": null
+    },
+    {
+      "examId": "seikei-a-sci",
+      "campusId": "seikei-kichijoji",
+      "who": null
+    },
+    {
+      "examId": "seikei-a-bus",
+      "campusId": "seikei-kichijoji",
+      "who": null
+    },
+    {
+      "examId": "seikei-a-lit",
+      "campusId": "seikei-kichijoji",
+      "who": null
+    },
+    {
+      "examId": "seikei-a-econ",
+      "campusId": "seikei-kichijoji",
+      "who": null
+    },
+    {
+      "examId": "seikei-a-gc",
+      "campusId": "seikei-kichijoji",
+      "who": null
+    },
+    {
+      "examId": "seikei-a-law",
+      "campusId": "seikei-kichijoji",
+      "who": null
+    },
+    {
+      "examId": "seikei-e",
+      "campusId": "seikei-kichijoji",
+      "who": null
+    },
+    {
+      "examId": "seikei-p",
+      "campusId": "seikei-kichijoji",
+      "who": null
+    },
+    {
+      "examId": "seijo-s",
+      "campusId": "seijo-seijo",
+      "who": null
+    },
+    {
+      "examId": "seijo-a-0203",
+      "campusId": "seijo-seijo",
+      "who": null
+    },
+    {
+      "examId": "seijo-a-0204",
+      "campusId": "seijo-seijo",
+      "who": null
+    },
+    {
+      "examId": "seijo-a-0205",
+      "campusId": "seijo-seijo",
+      "who": null
+    },
+    {
+      "examId": "seijo-a-0206",
+      "campusId": "seijo-seijo",
+      "who": null
+    },
+    {
+      "examId": "mg-zengakubu",
+      "campusId": "mg-yokohama",
+      "who": "1・2年（国際・情報数理学部は4年間）"
+    },
+    {
+      "examId": "mg-zengakubu",
+      "campusId": "mg-shirokane",
+      "who": "3・4年（国際・情報数理学部を除く）"
+    },
+    {
+      "examId": "mg-a-0203",
+      "campusId": "mg-yokohama",
+      "who": "1・2年（国際・情報数理学部は4年間）"
+    },
+    {
+      "examId": "mg-a-0203",
+      "campusId": "mg-shirokane",
+      "who": "3・4年（国際・情報数理学部を除く）"
+    },
+    {
+      "examId": "mg-a-0204",
+      "campusId": "mg-yokohama",
+      "who": "1・2年（国際・情報数理学部は4年間）"
+    },
+    {
+      "examId": "mg-a-0204",
+      "campusId": "mg-shirokane",
+      "who": "3・4年（国際・情報数理学部を除く）"
+    },
+    {
+      "examId": "mg-a-0206",
+      "campusId": "mg-yokohama",
+      "who": "1・2年（国際・情報数理学部は4年間）"
+    },
+    {
+      "examId": "mg-a-0206",
+      "campusId": "mg-shirokane",
+      "who": "3・4年（国際・情報数理学部を除く）"
+    },
+    {
+      "examId": "mg-a-0207",
+      "campusId": "mg-yokohama",
+      "who": "1・2年"
+    },
+    {
+      "examId": "mg-a-0207",
+      "campusId": "mg-shirokane",
+      "who": "3・4年"
+    },
+    {
+      "examId": "mg-b",
+      "campusId": "mg-yokohama",
+      "who": "1・2年"
+    },
+    {
+      "examId": "mg-b",
+      "campusId": "mg-shirokane",
+      "who": "3・4年"
+    },
+    {
+      "examId": "kokugakuin-a-0202",
+      "campusId": "kokugakuin-shibuya",
+      "who": "文・神道文化・法・経済学部"
+    },
+    {
+      "examId": "kokugakuin-a-0202",
+      "campusId": "kokugakuin-tamaplaza",
+      "who": "人間開発・観光まちづくり学部"
+    },
+    {
+      "examId": "kokugakuin-a-0203",
+      "campusId": "kokugakuin-shibuya",
+      "who": "文・神道文化・法・経済学部"
+    },
+    {
+      "examId": "kokugakuin-a-0203",
+      "campusId": "kokugakuin-tamaplaza",
+      "who": "人間開発・観光まちづくり学部"
+    },
+    {
+      "examId": "kokugakuin-a-0204",
+      "campusId": "kokugakuin-shibuya",
+      "who": "文・神道文化・法・経済学部"
+    },
+    {
+      "examId": "kokugakuin-a-0204",
+      "campusId": "kokugakuin-tamaplaza",
+      "who": "人間開発・観光まちづくり学部"
+    },
+    {
+      "examId": "kokugakuin-b",
+      "campusId": "kokugakuin-shibuya",
+      "who": "文・神道文化・法・経済学部"
+    },
+    {
+      "examId": "kokugakuin-b",
+      "campusId": "kokugakuin-tamaplaza",
+      "who": "人間開発・観光まちづくり学部"
+    },
+    {
+      "examId": "dokkyo-zenki",
+      "campusId": "dokkyo-soka",
+      "who": null
+    },
+    {
+      "examId": "dokkyo-evening",
+      "campusId": "dokkyo-soka",
+      "who": null
+    },
+    {
+      "examId": "dokkyo-gakka",
+      "campusId": "dokkyo-soka",
+      "who": null
+    },
+    {
+      "examId": "dokkyo-koki",
+      "campusId": "dokkyo-soka",
+      "who": null
+    },
+    {
+      "examId": "asia-gakka-0203",
+      "campusId": "asia-musashino",
+      "who": null
+    },
+    {
+      "examId": "asia-gakka-0204",
+      "campusId": "asia-musashino",
+      "who": null
+    },
+    {
+      "examId": "asia-gakka-0205",
+      "campusId": "asia-musashino",
+      "who": null
+    },
+    {
+      "examId": "asia-zentou-zenki",
+      "campusId": "asia-musashino",
+      "who": null
+    },
+    {
+      "examId": "asia-zentou-chuki",
+      "campusId": "asia-musashino",
+      "who": null
+    },
+    {
+      "examId": "asia-zentou-koki",
+      "campusId": "asia-musashino",
+      "who": null
+    },
+    {
+      "examId": "asia-ds-koki",
+      "campusId": "asia-musashino",
+      "who": null
+    },
+    {
+      "examId": "teikyo-1-130",
+      "campusId": "teikyo-hachioji",
+      "who": "経済・法・文・外国語・教育学部、医療技術学部スポーツ医療学科（健康スポーツ）"
+    },
+    {
+      "examId": "teikyo-1-130",
+      "campusId": "teikyo-itabashi",
+      "who": "医療技術学部（視能矯正・看護・診療放射線・臨床検査・救急救命士コース）"
+    },
+    {
+      "examId": "teikyo-1-131",
+      "campusId": "teikyo-hachioji",
+      "who": "経済・法・文・外国語・教育学部、医療技術学部スポーツ医療学科（健康スポーツ）"
+    },
+    {
+      "examId": "teikyo-1-131",
+      "campusId": "teikyo-itabashi",
+      "who": "医療技術学部（視能矯正・看護・診療放射線・臨床検査・救急救命士コース）"
+    },
+    {
+      "examId": "teikyo-1-21",
+      "campusId": "teikyo-hachioji",
+      "who": "経済・法・文・外国語・教育学部、医療技術学部スポーツ医療学科（健康スポーツ）"
+    },
+    {
+      "examId": "teikyo-1-21",
+      "campusId": "teikyo-itabashi",
+      "who": "医療技術学部（視能矯正・看護・診療放射線・臨床検査・救急救命士コース）"
+    },
+    {
+      "examId": "teikyo-2-220",
+      "campusId": "teikyo-hachioji",
+      "who": "経済・法・文・外国語・教育学部、医療技術学部スポーツ医療学科（健康スポーツ）"
+    },
+    {
+      "examId": "teikyo-2-220",
+      "campusId": "teikyo-itabashi",
+      "who": "医療技術学部（視能矯正・看護・診療放射線・臨床検査・救急救命士コース）"
+    },
+    {
+      "examId": "teikyo-2-221",
+      "campusId": "teikyo-hachioji",
+      "who": "経済・法・文・外国語・教育学部、医療技術学部スポーツ医療学科（健康スポーツ）"
+    },
+    {
+      "examId": "teikyo-2-221",
+      "campusId": "teikyo-itabashi",
+      "who": "医療技術学部（視能矯正・看護・診療放射線・臨床検査・救急救命士コース）"
+    },
+    {
+      "examId": "teikyo-3",
+      "campusId": "teikyo-hachioji",
+      "who": "経済・法・文・外国語・教育学部、医療技術学部スポーツ医療学科（健康スポーツ）"
+    },
+    {
+      "examId": "teikyo-3",
+      "campusId": "teikyo-itabashi",
+      "who": "医療技術学部（視能矯正・看護・診療放射線・臨床検査・救急救命士コース）"
+    },
+    {
+      "examId": "teikyo-ph-1-130",
+      "campusId": "teikyo-itabashi",
+      "who": null
+    },
+    {
+      "examId": "teikyo-ph-1-131",
+      "campusId": "teikyo-itabashi",
+      "who": null
+    },
+    {
+      "examId": "teikyo-ph-1-21",
+      "campusId": "teikyo-itabashi",
+      "who": null
+    },
+    {
+      "examId": "teikyo-ph-2-220",
+      "campusId": "teikyo-itabashi",
+      "who": null
+    },
+    {
+      "examId": "teikyo-ph-2-221",
+      "campusId": "teikyo-itabashi",
+      "who": null
+    },
+    {
+      "examId": "teikyo-ph-3",
+      "campusId": "teikyo-itabashi",
+      "who": null
+    },
+    {
+      "examId": "teikyo-ds-1-130",
+      "campusId": "teikyo-itabashi",
+      "who": null
+    },
+    {
+      "examId": "teikyo-ds-1-131",
+      "campusId": "teikyo-itabashi",
+      "who": null
+    },
+    {
+      "examId": "teikyo-ds-1-21",
+      "campusId": "teikyo-itabashi",
+      "who": null
+    },
+    {
+      "examId": "teikyo-ds-2-220",
+      "campusId": "teikyo-itabashi",
+      "who": null
+    },
+    {
+      "examId": "teikyo-ds-2-221",
+      "campusId": "teikyo-itabashi",
+      "who": null
+    },
+    {
+      "examId": "teikyo-ds-3",
+      "campusId": "teikyo-itabashi",
+      "who": null
+    },
+    {
+      "examId": "teikyo-med-121",
+      "campusId": "teikyo-itabashi",
+      "who": null
+    },
+    {
+      "examId": "teikyo-med-122",
+      "campusId": "teikyo-itabashi",
+      "who": null
+    },
+    {
+      "examId": "teikyo-med-123",
+      "campusId": "teikyo-itabashi",
       "who": null
     }
   ]
