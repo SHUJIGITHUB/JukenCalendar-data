@@ -825,6 +825,88 @@
           "東武東上線"
         ]
       }
+    },
+    {
+      "id": "jwu-mejiro",
+      "name": "目白キャンパス",
+      "university": "日本女子大学",
+      "address": "東京都文京区目白台2-8-1",
+      "access": "雑司が谷駅（3番出口）から徒歩約8分（JR目白駅から徒歩約15分）",
+      "walkMinutes": 8,
+      "station": {
+        "name": "雑司が谷",
+        "latitude": 35.72023,
+        "longitude": 139.71478,
+        "lines": [
+          "東京メトロ副都心線"
+        ]
+      }
+    },
+    {
+      "id": "twcu-zempukuji",
+      "name": "善福寺キャンパス",
+      "university": "東京女子大学",
+      "address": "東京都杉並区善福寺2-6-1",
+      "access": "西荻窪駅北口から徒歩約12分（バス約5分）",
+      "walkMinutes": 12,
+      "station": {
+        "name": "西荻窪",
+        "latitude": 35.70377,
+        "longitude": 139.59933,
+        "lines": [
+          "JR中央線",
+          "東京メトロ東西線"
+        ]
+      }
+    },
+    {
+      "id": "swu-setagaya",
+      "name": "世田谷キャンパス",
+      "university": "昭和女子大学",
+      "address": "東京都世田谷区太子堂1-7-57",
+      "access": "三軒茶屋駅南口から徒歩約7分",
+      "walkMinutes": 7,
+      "station": {
+        "name": "三軒茶屋",
+        "latitude": 35.6438,
+        "longitude": 139.67164,
+        "lines": [
+          "東急田園都市線",
+          "東急世田谷線"
+        ]
+      }
+    },
+    {
+      "id": "tsuda-kodaira",
+      "name": "小平キャンパス",
+      "university": "津田塾大学",
+      "address": "東京都小平市津田町2-1-1",
+      "access": "鷹の台駅から徒歩約8分",
+      "walkMinutes": 8,
+      "station": {
+        "name": "鷹の台",
+        "latitude": 35.72313,
+        "longitude": 139.46114,
+        "lines": [
+          "西武国分寺線"
+        ]
+      }
+    },
+    {
+      "id": "tsuda-sendagaya",
+      "name": "千駄ヶ谷キャンパス",
+      "university": "津田塾大学",
+      "address": "東京都渋谷区千駄ヶ谷1-18-24",
+      "access": "千駄ケ谷駅から徒歩約1分",
+      "walkMinutes": 1,
+      "station": {
+        "name": "千駄ケ谷",
+        "latitude": 35.68128,
+        "longitude": 139.71159,
+        "lines": [
+          "JR総武線"
+        ]
+      }
     }
   ],
   "links": [
@@ -1752,6 +1834,66 @@
       "examId": "rikkyo-0213",
       "campusId": "rikkyo-niiza",
       "who": "観光・コミュニティ福祉・現代心理・スポーツウエルネス学部"
+    },
+    {
+      "examId": "jwu-0201",
+      "campusId": "jwu-mejiro",
+      "who": null
+    },
+    {
+      "examId": "jwu-0202",
+      "campusId": "jwu-mejiro",
+      "who": null
+    },
+    {
+      "examId": "jwu-0203",
+      "campusId": "jwu-mejiro",
+      "who": null
+    },
+    {
+      "examId": "twcu-kobetsu-0203",
+      "campusId": "twcu-zempukuji",
+      "who": null
+    },
+    {
+      "examId": "twcu-kobetsu-0204",
+      "campusId": "twcu-zempukuji",
+      "who": null
+    },
+    {
+      "examId": "swu-a",
+      "campusId": "swu-setagaya",
+      "who": null
+    },
+    {
+      "examId": "swu-b",
+      "campusId": "swu-setagaya",
+      "who": null
+    },
+    {
+      "examId": "swu-march",
+      "campusId": "swu-setagaya",
+      "who": null
+    },
+    {
+      "examId": "tsuda-a-0205",
+      "campusId": "tsuda-kodaira",
+      "who": null
+    },
+    {
+      "examId": "tsuda-a-0206",
+      "campusId": "tsuda-kodaira",
+      "who": null
+    },
+    {
+      "examId": "tsuda-a-0207",
+      "campusId": "tsuda-sendagaya",
+      "who": null
+    },
+    {
+      "examId": "tsuda-b",
+      "campusId": "tsuda-kodaira",
+      "who": null
     }
   ]
 }
