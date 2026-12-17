@@ -1,6 +1,6 @@
 {
-  "version": 5,
-  "checkedAt": "2026-12-16",
+  "version": 6,
+  "checkedAt": "2026-12-17",
   "exams": [
     {
       "id": "ct-2027",
@@ -5256,6 +5256,106 @@
       "feeSourceUrl": null,
       "verified": true,
       "note": "一次選考は1/21・1/22・1/23から選べます（2日目以降は1日50,000円）。一次発表は1/28。二次選考は一次合格者のみ、2/4または2/5（出願時に選択）に板橋で行います。発表日は最終合格の発表日です。"
+    },
+    {
+      "id": "kanda-feb-0203",
+      "university": "神田外語大学",
+      "abbr": "神田外語",
+      "schoolType": "私立",
+      "prefecture": "千葉",
+      "faculty": "外国語学部（英米語・アジア言語・イベロアメリカ言語・国際コミュニケーション学科）・グローバル・リベラルアーツ学部",
+      "method": "一般入試 2月選考（2/3受験：2科目型・3科目型）",
+      "applyStart": "2027-01-04",
+      "applyDeadline": "2027-01-20",
+      "examDates": [
+        "2027-02-03"
+      ],
+      "resultDate": "2027-02-12",
+      "enrollDeadline": "2027-02-18",
+      "examFee": 35000,
+      "enrollFee": 200000,
+      "examGroup": null,
+      "requiresCommonTest": false,
+      "isCommonTest": false,
+      "sourceUrl": "https://www.kandagaigo.ac.jp/kuis/admissions/guide/ippan/",
+      "feeSourceUrl": null,
+      "verified": true,
+      "note": "2/3は3科目型（英語・国語・歴史）もあり、3科目型に出願すると同じ日の2科目型でも判定されます（追加の検定料なし）。 試験日は2/3・2/5・2/6から選べ、3日とも受験できます。全学部・学科・専攻を併願できます。同じ月の一般入試で併願すると、2出願目の検定料は10,000円、3出願目以降は0円。 試験会場は神田外語大学（幕張）。二段階手続を選ぶと、残りの納入は2/26までです。"
+    },
+    {
+      "id": "kanda-feb-0205",
+      "university": "神田外語大学",
+      "abbr": "神田外語",
+      "schoolType": "私立",
+      "prefecture": "千葉",
+      "faculty": "外国語学部（英米語・アジア言語・イベロアメリカ言語・国際コミュニケーション学科）・グローバル・リベラルアーツ学部",
+      "method": "一般入試 2月選考（2/5受験：2科目型）",
+      "applyStart": "2027-01-04",
+      "applyDeadline": "2027-01-20",
+      "examDates": [
+        "2027-02-05"
+      ],
+      "resultDate": "2027-02-12",
+      "enrollDeadline": "2027-02-18",
+      "examFee": 35000,
+      "enrollFee": 200000,
+      "examGroup": null,
+      "requiresCommonTest": false,
+      "isCommonTest": false,
+      "sourceUrl": "https://www.kandagaigo.ac.jp/kuis/admissions/guide/ippan/",
+      "feeSourceUrl": null,
+      "verified": true,
+      "note": "試験日は2/3・2/5・2/6から選べ、3日とも受験できます。全学部・学科・専攻を併願できます。同じ月の一般入試で併願すると、2出願目の検定料は10,000円、3出願目以降は0円。 試験会場は神田外語大学（幕張）。二段階手続を選ぶと、残りの納入は2/26までです。"
+    },
+    {
+      "id": "kanda-feb-0206",
+      "university": "神田外語大学",
+      "abbr": "神田外語",
+      "schoolType": "私立",
+      "prefecture": "千葉",
+      "faculty": "外国語学部（英米語・アジア言語・イベロアメリカ言語・国際コミュニケーション学科）・グローバル・リベラルアーツ学部",
+      "method": "一般入試 2月選考（2/6受験：2科目型）",
+      "applyStart": "2027-01-04",
+      "applyDeadline": "2027-01-20",
+      "examDates": [
+        "2027-02-06"
+      ],
+      "resultDate": "2027-02-12",
+      "enrollDeadline": "2027-02-18",
+      "examFee": 35000,
+      "enrollFee": 200000,
+      "examGroup": null,
+      "requiresCommonTest": false,
+      "isCommonTest": false,
+      "sourceUrl": "https://www.kandagaigo.ac.jp/kuis/admissions/guide/ippan/",
+      "feeSourceUrl": null,
+      "verified": true,
+      "note": "試験日は2/3・2/5・2/6から選べ、3日とも受験できます。全学部・学科・専攻を併願できます。同じ月の一般入試で併願すると、2出願目の検定料は10,000円、3出願目以降は0円。 試験会場は神田外語大学（幕張）。二段階手続を選ぶと、残りの納入は2/26までです。"
+    },
+    {
+      "id": "kanda-mar",
+      "university": "神田外語大学",
+      "abbr": "神田外語",
+      "schoolType": "私立",
+      "prefecture": "千葉",
+      "faculty": "外国語学部（英米語・アジア言語・イベロアメリカ言語・国際コミュニケーション学科）・グローバル・リベラルアーツ学部",
+      "method": "一般入試 3月選考（2科目型）",
+      "applyStart": "2027-02-12",
+      "applyDeadline": "2027-02-20",
+      "examDates": [
+        "2027-03-02"
+      ],
+      "resultDate": "2027-03-04",
+      "enrollDeadline": "2027-03-09",
+      "examFee": 35000,
+      "enrollFee": 200000,
+      "examGroup": null,
+      "requiresCommonTest": false,
+      "isCommonTest": false,
+      "sourceUrl": "https://www.kandagaigo.ac.jp/kuis/admissions/guide/ippan/",
+      "feeSourceUrl": null,
+      "verified": true,
+      "note": "試験会場は神田外語大学（幕張）。二段階手続は選べません（入学金を含む納入金を3/9までに納めます）。同じ月の一般入試で併願すると、2出願目の検定料は10,000円、3出願目以降は0円。"
     }
   ]
 }

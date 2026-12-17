@@ -1077,6 +1077,22 @@
           "JR埼京線"
         ]
       }
+    },
+    {
+      "id": "kanda-makuhari",
+      "name": "幕張キャンパス",
+      "university": "神田外語大学",
+      "address": "千葉県千葉市美浜区若葉1-4-1",
+      "access": "海浜幕張駅から徒歩約15分（北口からバス約5分）",
+      "walkMinutes": 15,
+      "station": {
+        "name": "海浜幕張",
+        "latitude": 35.64841,
+        "longitude": 140.04191,
+        "lines": [
+          "JR京葉線"
+        ]
+      }
     }
   ],
   "links": [
@@ -2418,6 +2434,26 @@
     {
       "examId": "teikyo-med-123",
       "campusId": "teikyo-itabashi",
+      "who": null
+    },
+    {
+      "examId": "kanda-feb-0203",
+      "campusId": "kanda-makuhari",
+      "who": null
+    },
+    {
+      "examId": "kanda-feb-0205",
+      "campusId": "kanda-makuhari",
+      "who": null
+    },
+    {
+      "examId": "kanda-feb-0206",
+      "campusId": "kanda-makuhari",
+      "who": null
+    },
+    {
+      "examId": "kanda-mar",
+      "campusId": "kanda-makuhari",
       "who": null
     }
   ]
